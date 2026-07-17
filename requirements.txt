@@ -1,0 +1,7 @@
+# Core (Stages 1 & 2)
+pandas>=2.0
+requests>=2.25
+
+# Optional — only needed for Stage 3 --live (real OpenAI calls).
+# The default offline demo needs nothing here.
+# openai>=1.0
